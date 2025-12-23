@@ -1,0 +1,82 @@
+<div class="header-area">
+    <h2>Welcome</h2>
+</div>
+
+<div class="feature-area">
+    <div class="feature">(FEATURE)</div>
+    <div class="feature">(FEATURE)</div>
+    <div class="feature">(FEATURE)</div>    
+</div>
+
+<div class="signup">(SIGN UP)</div>
+        
+<div class="content">(CONTENT)</div>
+
+<style>
+  .header-area {
+    background: #a8d5ff;
+    padding: 60px 20px;
+    text-align: center;
+    font-size: 24px;
+    color: #666;
+    letter-spacing: 2px;
+  }
+
+  .feature-area {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+
+  .feature {
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    padding: 80px 20px;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .feature:nth-child(1){
+    background: #ffe0b3;
+  }
+  
+  .feature:nth-child(2){
+    background: #002fff;
+  }
+
+  .feature:nth-child(3){
+    background: #00ff2a;
+  }
+
+  .signup {
+    background: #ffb3b3;
+    text-align: center;
+    padding: 100px;
+    font-size: 20px;
+    color: #333;
+  }
+
+  .content {
+    background: #e6e6e6;
+    padding: 80px 20px;
+    font-size: 16px;
+    color: #444;
+    text-align: center;
+  }
+
+/* Tablet */
+@media (max-width: 768px) {
+    .feature-area {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .feature-area {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
